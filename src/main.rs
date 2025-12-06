@@ -17,8 +17,8 @@ fn has_changes(ui: &mut Ui, command: &CommandHelper, _: CustomCommand) -> Result
         .transpose()?;
     if let Some(wc_commit) = &maybe_wc_commit {
         let parent_tree = wc_commit.parent_tree(repo.as_ref())?;
-        let tree = wc_commit.tree()?;
-        let wc_has_changes = tree.id() != parent_tree.id();
+        let tree = wc_commit.tree();
+        let wc_has_changes = tree.tree_ids() != parent_tree.tree_ids();
         if wc_has_changes {
             let mut formatter = ui.stdout_formatter();
             write!(formatter, "(±)")?;

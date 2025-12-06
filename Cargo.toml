@@ -4,6 +4,6 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-clap = "4.5.51"
-jj-cli = "0.35.0"
-jj-lib = "0.35.0"
+clap = "4.5.53"
+jj-cli = "0.36.0"
+jj-lib = "0.36.0"
